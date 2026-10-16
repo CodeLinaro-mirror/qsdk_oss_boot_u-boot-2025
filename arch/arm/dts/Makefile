@@ -20,6 +20,7 @@ dtb-$(CONFIG_TARGET_IPQ5210) += ipq5210-emulation.dtb \
 				ipq5210-rdp502.dtb \
 				ipq5210-rdp503.dtb \
 				ipq5210-rdp504.dtb \
+				ipq5210-rdp535.dtb \
 				ipq5210-rdp505.dtb \
 				ipq5210-rdp511.dtb \
 				ipq5210-rdp512.dtb \
