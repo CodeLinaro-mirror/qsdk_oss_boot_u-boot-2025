@@ -710,6 +710,14 @@ static const struct pcie_sku ipq5424 = {
 	},
 };
 
+static const struct pcie_sku ipq5210 = {
+	.max_pcie = 2,
+	.sku_info = {
+		[0] = { .reg = 0xA4024, .sts_bit = 10 },
+		[1] = { .reg = 0xA4024, .sts_bit = 11 },
+	},
+};
+
 static const struct pcie_sku ipq9650 = {
 	.max_pcie = 5,
 	.sku_info = {
@@ -753,7 +761,7 @@ static const struct qcom_pcie_ops ops_ipq5424 = {
 
 static const struct qcom_pcie_ops ops_ipq5210 = {
 	.config_sid = NULL,
-	.sku = NULL,
+	.sku = &ipq5210,
 	.clear_sid = qcom_pcie_clear_sidtable,
 	.slv_addr_space_size = SLV_ADDR_SPACE_SZ_1_27_0,
 };
